@@ -14,3 +14,5 @@
 *.zip
 /.vs
 /src/.vs
+config.bat
+node_modules
